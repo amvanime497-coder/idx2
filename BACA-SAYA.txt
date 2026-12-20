@@ -1,0 +1,37 @@
+Saham IDX – versi perbaikan screener
+====================================
+
+File utama:
+- index.html      tampilan aplikasi
+- server.js       API dan server Vercel/lokal
+- analysis.js     indikator, skor sinyal, area entry, SL, target, dan RR
+- idx.js          pengambilan data harga dan proses scan
+- scan.js         pemindaian semua saham untuk GitHub Actions
+- feed.js         berita
+- scan.json       hasil scan terakhir
+- universe.json   daftar saham
+- ipo.json        data IPO
+- .github/workflows/scan.yml jadwal scan otomatis
+
+Perbaikan:
+1. BUY/SELL memerlukan konfirmasi tren dan MACD; RSI oversold tidak otomatis memberi sinyal BUY.
+2. Volume dibandingkan dengan rata-rata 20 hari sebelumnya dan ikut memberi konfirmasi skor.
+3. RR Target 1 dan Target 2 ditampilkan terpisah, dihitung dari batas atas area entry.
+4. Stop loss mempertimbangkan jarak ATR dan support 20 hari.
+5. Peringatan ditampilkan bila Target 1 berada di atas resistance 20 hari.
+6. Data screener menyertakan RR, entry, SL, target, resistance, dan rasio volume.
+7. Tombol pada halaman screener diberi label Muat ulang hasil karena pada hosting Vercel tombol tersebut hanya mengambil hasil scan tersimpan. Scan baru dijalankan oleh GitHub Actions.
+
+Menjalankan lokal:
+  npm start
+Lalu buka http://localhost:3000
+
+Deploy:
+Push seluruh isi folder ke GitHub dan deploy repository ke Vercel.
+Aktifkan GitHub Actions agar scan terjadwal berjalan. Jadwal workflow adalah setiap jam pada hari kerja, sekitar 09.10–16.10 WIB.
+Untuk scan manual, buka GitHub repository > Actions > scan > Run workflow.
+
+Catatan:
+- Sinyal teknikal bukan jaminan hasil transaksi.
+- Nilai transaksi, harga, volume, dan indikator bergantung pada ketersediaan serta ketepatan data sumber.
+- Uji hasil dengan backtesting dan paper trading sebelum dipakai mengambil keputusan nyata.

@@ -1,0 +1,155 @@
+{
+  "diperbarui": "2026-12-20",
+  "catatan": "Per 20 Des 2026 belum ada IPO yang membuka masa penawaran atau punya jadwal resmi. BEI mencatat 7 calon emiten di pipeline (per 11 Des: 3 basic materials, 2 energi, 1 keuangan, 1 kesehatan), tetapi nama dan jadwalnya belum dipublikasikan, dan banyak yang diperkirakan baru jalan awal 2027. Begitu ada yang membuka bookbuilding, tambahkan ke \"akan\" di ipo.json (format ada di BACA-SAYA.txt) atau cek langsung e-ipo.co.id. Data diisi dari berita yang mengutip prospektus; cek ulang ke prospektus resmi sebelum bertindak.",
+  "daftar": [
+    {
+      "kode": "ANDA",
+      "nama": "PT Andalan Artha Primanusa Tbk",
+      "sektor": "Jasa kontraktor pertambangan (batu bara & nikel)",
+      "mulaiPenawaran": "2026-12-08",
+      "akhirPenawaran": "2026-12-11",
+      "listing": "2026-12-15",
+      "hargaPenawaran": 189,
+      "sahamBeredarJuta": 6676,
+      "danaMiliar": 316.76,
+      "freeFloatPersen": 25.1,
+      "pendapatanMiliar": [
+        517.03,
+        415.43,
+        368.82
+      ],
+      "labaMiliar": [
+        5.14
+      ],
+      "labaTTMMiliar": 13.65,
+      "der": 2.63,
+      "perSektor": null,
+      "penggunaanDana": "bayar utang sebagian",
+      "danaUtangPersen": 35,
+      "hariPertama": "Listing 15 Des: langsung ARA +34,39% ke Rp254 dari harga IPO Rp189. Pemesanan 130x dari saham ditawarkan (Rp4,39 triliun).",
+      "risiko": [
+        "Pendapatan turun tiga tahun berturut-turut (2023–2025) dan turun 8,7% di semester I-2026",
+        "Laba semester I-2026 Rp11,77 M naik 261%, tapi dari basis kecil (Rp3,26 M) dan sebagian dari kompensasi afiliasi Rp5,2 M",
+        "Pelanggan terbesar masih 52% pendapatan (semester I-2026)",
+        "Arus kas operasi turun ke Rp26,4 M dari Rp58,3 M; sebagian rasio kovenan kreditur belum terpenuhi per 30 Jun 2026",
+        "Sekitar 35% dana IPO dipakai bayar utang, bukan menambah kapasitas",
+        "Ada Waran Seri I (1 waran per 7 saham, harga pelaksanaan Rp695) yang bisa menambah saham beredar"
+      ],
+      "sumber": [
+        [
+          "Kompas: ANDA ARA saat listing",
+          "https://money.kompas.com/read/2026/12/15/092207026/resmi-ipo-saham-anda-langsung-ara-naik-3439-persen-ke-rp-254"
+        ],
+        [
+          "Kontan: kinerja & penggunaan dana",
+          "https://investasi.kontan.co.id/news/pasca-ipo-andalan-artha-primanusa-anda-siap-geber-ekspansi"
+        ],
+        [
+          "Katadata: fakta IPO ANDA",
+          "https://katadata.co.id/finansial/bursa/6af128916b29f/fakta-ipo-andalan-artha-anda-kinerja-kans-dividen-30-hingga-jejak-prajogo"
+        ]
+      ],
+      "hitungSendiri": "Laba 12 bulan terakhir = laba 2025 (Rp5,14 M) + semester I-2026 − semester I-2025. Saham beredar 6,676 miliar = 1,676 miliar ÷ 25,1%."
+    },
+    {
+      "kode": "BUAT",
+      "nama": "PT Bumi Atsiri Prima Tbk",
+      "sektor": "Minyak atsiri (minyak nilam, ekspor)",
+      "mulaiPenawaran": "2026-12-01",
+      "akhirPenawaran": "2026-12-07",
+      "listing": "2026-12-09",
+      "hargaPenawaran": 168,
+      "sahamBeredarJuta": 2134,
+      "danaMiliar": 89.71,
+      "freeFloatPersen": 25.02,
+      "pendapatanMiliar": [
+        244.5,
+        440.76
+      ],
+      "labaMiliar": [
+        24.58,
+        22.96
+      ],
+      "labaTTMMiliar": 28.81,
+      "der": 1.25,
+      "perSektor": null,
+      "penggunaanDana": "modal kerja",
+      "hariPertama": "Listing 9 Des: dibuka Rp172 (+2,38%). Per laporan 16 Des, harga sekitar Rp146, sekitar 13% di bawah harga IPO.",
+      "risiko": [
+        "Pendapatan 5 bulan 2026 stagnan (Rp251,98 M vs Rp252,22 M), laba naik karena beban usaha turun",
+        "Liabilitas melonjak ke Rp188,7 M per Mei 2026 dari Rp42,7 M di akhir 2025 (DER Rp188,7 M / ekuitas ±Rp151 M, hitungan sendiri)",
+        "Arus kas operasi dan pasokan bahan baku disebut sebagai risiko di prospektus",
+        "Ketergantungan pada satu produk: minyak nilam 85% penjualan ekspor",
+        "Dana IPO kecil (Rp89,7 M), harga mudah bergerak liar"
+      ],
+      "sumber": [
+        [
+          "CNBC Indonesia: BUAT resmi IPO",
+          "https://www.cnbcindonesia.com/market/20261209090850-17-792273/bumi-atsiri--buat--resmi-ipo-saham-naik-tipis-238"
+        ],
+        [
+          "Bloomberg Technoz: penetapan harga IPO",
+          "https://www.bloombergtechnoz.com/detail-news/129436/harga-pelaksanaan-ipo-buat-tak-sampai-batas-kanan"
+        ],
+        [
+          "Kontan: prospek bisnis BUAT",
+          "https://investasi.kontan.co.id/news/bersiap-ipo-intip-prospek-bisnis-bumi-atsiri-prima-buat"
+        ]
+      ],
+      "hitungSendiri": "Pendapatan 2024 (Rp244,5 M) dihitung dari pertumbuhan 80,3% ke Rp440,76 M; laba 12 bulan terakhir = laba 2025 + Jan–Mei 2026 − Jan–Mei 2025; DER dari aset dikurangi liabilitas."
+    }
+  ],
+  "akan": [],
+  "rencana": [
+    {
+      "nama": "Target BEI 2027",
+      "ket": "BEI menargetkan 25 pencatatan saham baru pada 2027 (target 2026 dipangkas dari 50 jadi 15 dan realisasinya 9). Bursa juga memperketat seleksi calon emiten.",
+      "sumber": [
+        [
+          "Detik: BEI patok 25 emiten baru 2027",
+          "https://finance.detik.com/bursa-dan-valas/d-8727699/bei-patok-target-25-emiten-baru-di-2027"
+        ]
+      ]
+    },
+    {
+      "nama": "Calon dari MNC Sekuritas (±4 emiten)",
+      "ket": "Sektor yang dijajaki: barang konsumsi (FMCG), logistik, dan perdagangan. Nama perusahaan belum diumumkan.",
+      "sumber": [
+        [
+          "Katadata: MNC Sekuritas bawa 4 calon emiten 2027",
+          "https://katadata.co.id/finansial/bursa/6b19075152433/mnc-sekuritas-bakal-boyong-4-calon-emiten-ipo-tahun-depan-ini-sektor-sektornya"
+        ]
+      ]
+    },
+    {
+      "nama": "Calon dari Indo Premier (±6 emiten)",
+      "ket": "Mayoritas skala besar, IPO dilakukan jika kondisi pasar mendukung. Sektor dan nama belum diumumkan.",
+      "sumber": [
+        [
+          "EmitenNews: Indo Premier siapkan 6 IPO 2027",
+          "https://www.emitennews.com/news/bidik-6-ipo-2027-indo-premier-ipot-siapkan-perusahaan-skala-besar"
+        ]
+      ]
+    },
+    {
+      "nama": "PT Persib Bandung Bermartabat",
+      "ket": "Manajemen menargetkan IPO di 2027 (bukan 2026) dan lebih dulu merapikan audit serta pembukuan. Belum ada jadwal atau prospektus.",
+      "sumber": [
+        [
+          "Riaurealita: Persib targetkan IPO 2027",
+          "https://riaurealita.com/detail/35472/persib-bandung-targetkan-ipo-di-bei-pada-2027-manajemen-fokus-rapikan-pembukuan"
+        ]
+      ]
+    },
+    {
+      "nama": "BUMN / perusahaan hasil restrukturisasi Danantara",
+      "ket": "Danantara menargetkan IPO sejumlah BUMN baru mulai 2027 setelah konsolidasi selesai. Belum ada nama dan jadwal pasti.",
+      "sumber": [
+        [
+          "Tempo: IPO BUMN 2027",
+          "https://www.tempo.co/ekonomi/soal-ipo-bumn-pada-2027-bei-tekankan-kualitas-emiten-2114829"
+        ]
+      ]
+    }
+  ]
+}
